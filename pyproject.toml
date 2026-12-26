@@ -1,5 +1,5 @@
 [build-system]
-requires = [ 'flit-core<5,>=3.2; python_version >= "3.10"', 'flit-core<4,>=3.2; python_version < "3.10"',]
+requires = [ 'flit-core<4.1,>=3.2; python_version >= "3.10"', 'flit-core<4,>=3.2; python_version < "3.10"',]
 build-backend = "flit_core.buildapi"
 
 [project]
@@ -29,7 +29,12 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
-dependencies = [ "apeye-core>=1.1.4", "domdf-python-tools>=2.6.0", "platformdirs>=2.3.0", "requests>=2.24.0",]
+dependencies = [
+    "apeye-core>=1.1.4",
+    "domdf-python-tools>=2.6.0",
+    "platformdirs>=2.3.0",
+    "requests<2.33,>=2.24.0",
+]
 dynamic = []
 
 [project.license]
